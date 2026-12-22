@@ -103,6 +103,7 @@ window.RESOURCES = [
   ["tsParticles", "https://particles.js.org", "effects", "MIT", "Highly customizable particles, confetti and fireworks for any framework.", ["particles", "confetti", "backgrounds"]],
   ["Vanta.js", "https://www.vantajs.com", "effects", "MIT", "Animated 3D backgrounds (waves, fog, net, birds) in a few lines.", ["backgrounds", "webgl"]],
   ["ShaderGradient", "https://www.shadergradient.co", "effects", "MIT", "Beautiful moving 3D mesh gradients for React/Framer.", ["gradients", "backgrounds", "webgl"]],
+  ["WebGPU storm clouds", "https://anriku-ventures.github.io/webgpu-storm-clouds/", "effects", "MIT", "A canvas background with flashing lightning and a viewer for the WGSL shaders.", ["webgpu", "wgsl", "backgrounds", "clouds"]],
   ["Granim.js", "https://sarcadass.github.io/granim.js/", "effects", "MIT", "Create fluid and interactive gradient animations.", ["gradients", "backgrounds"]],
   ["Hero Patterns", "https://heropatterns.com", "effects", "CC BY 4.0", "Repeatable SVG background patterns for your web projects.", ["patterns", "svg", "backgrounds"]],
   ["Atropos", "https://atroposjs.com", "effects", "MIT", "Stunning touch-friendly 3D parallax hover effects.", ["tilt", "parallax", "cards"]],
